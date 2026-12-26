@@ -5,6 +5,8 @@ var datePicker = new DatePicker { MinimumDate = DateTime.MinValue };
 // Windows, time zone ahead of UTC: showing it ends the app with ArgumentOutOfRangeException
 ```
 
+Issue: https://github.com/dotnet/maui/issues/42468
+
 ## Run it
 
 On Windows, with the .NET 11.0.100 SDK:
@@ -47,6 +49,6 @@ The logs and pictures of each run are in its `windows` artifact.
 
 ## Versions
 
-- .NET SDK 11.0.100, workload set 11.0.100.1
+- .NET SDK 11.0.100, workload set 11.0.100.1. The workflow run linked in the issue used SDK 11.0.101, because `global.json` accepts later patches.
 - Microsoft.Maui.Controls 11.0.20
 - GitHub's `windows-latest` runner
